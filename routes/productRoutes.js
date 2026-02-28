@@ -1,9 +1,11 @@
 const express = require("express");
 const router = express.Router();
-const createProduct = require("../controllers/productController");
-const { getAllProducts } = require("../controllers/productController");
+//we write 2 endpoints in object 
+const {createProduct, getAllProducts } = require("../controllers/productController");
 
-router.get("/products", createProduct);
+// post not get  
+router.post("/products", createProduct);
+ 
 router.get("/products/all", getAllProducts);
 
 module.exports = router;

@@ -6,7 +6,8 @@ const productSchema = new mongoose.Schema({
     required: true,
   },
   price: {
-    type: String,
+    // number not string
+    type: Number,
     required: true,
   },
   category: {
@@ -15,4 +16,6 @@ const productSchema = new mongoose.Schema({
   },
 });
 
-module.exports = mongoose.model("Product", productSchema);
+const Product = mongoose.model("Product", productSchema);
+
+module.exports = Product;
